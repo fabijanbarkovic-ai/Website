@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izračun kalorij in hranil</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Izračun kalorij in hranil</h1>
+    <p>Dodaj svoja živila in količine, da izračunaš skupni vnos kalorij, beljakovin, ogljikovih hidratov in maščob</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Domov</a>
+    <a href="prehrana.html">Prehrana</a>
+    <a href="sport.html">Šport</a>
+    <a href="motivacija.html">Motivacija</a>
+    <a href="rutina.html">Rutina</a>
+    <a href="izracun.html" class="active">Izračun kalorij</a>
+  </nav>
+
+  <main>
+
+    <section id="sectionA">
+      <h2>Izračun kalorij in hranil</h2>
+      <p>Dodaj živila, vneseš količine in klikni "Izračunaj".</p>
+    </section>
+
+    <section id="sectionB" class="highlight-section">
+      <div id="foodContainer">
+        <!-- Tukaj se bodo dodajala živila -->
+      </div>
+
+      <div style="text-align:center; margin-top:20px;">
+        <button onclick="addFood()">Dodaj živilo</button>
+        <button onclick="calculateNutrition()">Izračunaj skupno</button>
+      </div>
+    </section>
+
+    <section id="sectionC">
+      <h3>Skupni vnos:</h3>
+      <p id="results" style="font-weight:bold;"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>2025 - Izračun kalorij in hranil - avtor Fabijan Barkovič</p>
+  </footer>
+
+</body>
+</html>
